@@ -43,14 +43,3 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para registrar pr
 
 
 
-
-
-
-
-
-- C#
-- .NET 8
-- Windows Forms
-- Visual Studio
-- ErrorProvider
-- MessageBox
